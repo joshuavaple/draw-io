@@ -1,6 +1,6 @@
-<mxfile host="Electron">
+<mxfile host="app.diagrams.net">
   <diagram name="Page-1" id="j11iK0X0JhxkMJSI6Eje">
-    <mxGraphModel dx="1722" dy="428" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" background="light-dark(#DADADA,#242424)" math="0" shadow="0">
+    <mxGraphModel dx="1921" dy="595" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" background="light-dark(#DADADA,#242424)" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -629,7 +629,7 @@
             <mxPoint as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="NZi1BtPsg3wXXrb4t3GZ-84" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontFamily=Helvetica;spacing=5;labelBackgroundColor=none;" value="Files in cloud storage" vertex="1">
+        <mxCell id="NZi1BtPsg3wXXrb4t3GZ-84" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontFamily=Helvetica;spacing=5;labelBackgroundColor=none;" value="Files in cloud storage (S3, ADLS-2)" vertex="1">
           <mxGeometry height="50" width="100" x="90" y="980" as="geometry" />
         </mxCell>
         <mxCell id="NZi1BtPsg3wXXrb4t3GZ-99" edge="1" parent="1" source="NZi1BtPsg3wXXrb4t3GZ-86" style="edgeStyle=orthogonalEdgeStyle;shape=connector;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=default;strokeWidth=1.25;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=blockThin;endFill=1;endSize=7;" target="NZi1BtPsg3wXXrb4t3GZ-89">
@@ -643,11 +643,11 @@
         <mxCell id="NZi1BtPsg3wXXrb4t3GZ-86" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontFamily=Helvetica;spacing=5;labelBackgroundColor=none;" value="Files in volume" vertex="1">
           <mxGeometry height="50" width="100" x="290" y="980" as="geometry" />
         </mxCell>
-        <mxCell id="NZi1BtPsg3wXXrb4t3GZ-101" edge="1" parent="1" source="NZi1BtPsg3wXXrb4t3GZ-89" style="edgeStyle=orthogonalEdgeStyle;shape=connector;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.043;entryY=0.489;entryDx=0;entryDy=0;strokeColor=default;strokeWidth=1.25;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=blockThin;endFill=1;endSize=7;" target="NZi1BtPsg3wXXrb4t3GZ-90">
+        <mxCell id="NZi1BtPsg3wXXrb4t3GZ-101" edge="1" parent="1" source="NZi1BtPsg3wXXrb4t3GZ-89" style="edgeStyle=orthogonalEdgeStyle;shape=connector;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=default;strokeWidth=1.25;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=blockThin;endFill=1;endSize=7;" target="NZi1BtPsg3wXXrb4t3GZ-90">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="NZi1BtPsg3wXXrb4t3GZ-102" connectable="0" parent="NZi1BtPsg3wXXrb4t3GZ-101" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="produces" vertex="1">
-          <mxGeometry relative="1" x="-0.1621" as="geometry">
+          <mxGeometry relative="1" x="-0.1636" as="geometry">
             <mxPoint as="offset" />
           </mxGeometry>
         </mxCell>
@@ -655,7 +655,7 @@
           <mxGeometry height="50" width="110" x="490" y="980" as="geometry" />
         </mxCell>
         <mxCell id="NZi1BtPsg3wXXrb4t3GZ-90" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontFamily=Helvetica;spacing=5;labelBackgroundColor=none;" value="Streaming Table" vertex="1">
-          <mxGeometry height="50" width="80" x="690" y="980" as="geometry" />
+          <mxGeometry height="50" width="80" x="710" y="980" as="geometry" />
         </mxCell>
         <mxCell id="NZi1BtPsg3wXXrb4t3GZ-103" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;align=left;spacing=5;labelBackgroundColor=none;" value="&lt;div style=&quot;&quot;&gt;&lt;font face=&quot;Lucida Console&quot;&gt;&lt;div style=&quot;color: light-dark(rgb(255, 0, 0), rgb(255, 144, 144));&quot;&gt;&lt;span style=&quot;color: light-dark(rgb(255, 0, 0), rgb(255, 144, 144)); background-color: transparent;&quot;&gt;CREATE OR REFRESH STREAMING TABLE mytable&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;color: light-dark(rgb(255, 0, 0), rgb(255, 144, 144));&quot;&gt;SCHEDULE EVERY 1 WEEK&lt;/div&gt;&lt;div style=&quot;color: light-dark(rgb(255, 0, 0), rgb(255, 144, 144));&quot;&gt;AS&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;color: rgb(0, 0, 255);&quot;&gt;SELECT *&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;color: rgb(0, 0, 255);&quot;&gt;FROM STREAM read_files(&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;color: rgb(0, 0, 255);&quot;&gt;&amp;nbsp; &#39;/Volumes/path/to-files&#39;,&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;color: rgb(0, 0, 255);&quot;&gt;&amp;nbsp; format =&amp;gt; &#39;CSV&#39;,&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;color: rgb(0, 0, 255);&quot;&gt;&amp;nbsp; header =&amp;gt; true&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;color: rgb(0, 0, 255);&quot;&gt;);&lt;/span&gt;&lt;/div&gt;&lt;/font&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="150" width="325" x="1170" y="1550" as="geometry" />
